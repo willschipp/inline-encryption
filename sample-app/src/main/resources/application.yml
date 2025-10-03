@@ -1,0 +1,9 @@
+encryption:
+  key: wYtm74LeE0uhnhDxcfFKN8VhgtR5/oeDoONQvlagJQ4=
+
+spring:
+  profiles:
+    include: 'keys'
+
+s3:
+  bucketname: quick-junk-bucket

@@ -1,0 +1,4 @@
+<Javascript timeLimit="200" name="EncodeAuthHeader">
+    <DisplayName>EncodeAuthHeader</DisplayName>
+    <ResourceURL>jsc://encodeAuthHeader.js</ResourceURL>
+</Javascript>
